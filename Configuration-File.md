@@ -1,6 +1,6 @@
 ### bot/config.json
 
-**This guide is updated for version 2.3.0**
+**This guide is updated for version 2.1.2**
 
 `false` = off `true` = on
 
