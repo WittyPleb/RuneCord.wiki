@@ -1,6 +1,6 @@
 ### .env.example
 
-**This guide is updated for version 2.3.0**
+**This guide is updated for version 2.1.2**
 
 ###### `TOKEN`
 To get the value for `TOKEN` you must first create an application on [Discord](https://discordapp.com/developers/docs/intro).
