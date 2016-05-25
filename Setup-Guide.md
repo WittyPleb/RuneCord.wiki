@@ -53,8 +53,6 @@ Before running the bot you need to [install the dependencies](#install-dependenc
 In the folder you put the files in, `Shift+Right click` and select `open command window here`.   
 In the command prompt type `npm install`. If you finished all of the above you should be fine. You can ignore some of the errors.
 
-The last step before running your bot is to create a folder called `db` and add 2 files in it: `servers.json` and `times.json` both of which need to have an initial value of `{}`.
-
 The bot should now be ready!   
 Open a command prompt like above and type `npm test` to test the bot and see if it works.  
 If the bot passed all the checks, you may type `npm start` to start RuneCord!   
