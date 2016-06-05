@@ -23,4 +23,4 @@ Once the widget is created, you will see a textbox area with some source code. Y
 ###### `CARBON_KEY`
 You will get this key when you add your bot to [Carbon](https://www.carbonitex.net/discord/).
 
-**If you do not have a Carbon key, remove this value from your `.env` files.**
+**If you do not have a Carbon key, remove this value from your `.env` file.**
