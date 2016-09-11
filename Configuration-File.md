@@ -1,6 +1,6 @@
 ### bot/config.json
 
-**This guide is updated for version 2.2.1**
+**This guide is updated for version 3.0.1**
 
 `false` = off `true` = on
 
@@ -9,15 +9,6 @@ Set this to the prefix that commands will use. It must be **one** character in l
 
 `"mod_command_prefix": ")",`   
 Set this to the prefix mod commands will use. It must be **one** character in length
-
-`"non_essential_event_listeners": true,`   
-Turn this off if you don't want to track things like `serverNewMember` `channelUpdated` `userBanned` etc.
-
-`"debug": false,`   
-Show debug information.
-
-`"show_warn": false,`   
-Show discord.js warn data.
 
 `"whitelist": [],`   
 The ids of servers you don't want the bot to remove with `}remove-inactive`. (Strings)
