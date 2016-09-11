@@ -1,6 +1,6 @@
 ### .env.example
 
-**This guide is updated for version 2.2.1**
+**This guide is updated for version 3.0.1**
 
 ###### `TOKEN`
 To get the value for `TOKEN` you must first create an application on [Discord](https://discordapp.com/developers/docs/intro).
@@ -23,4 +23,8 @@ Once the widget is created, you will see a textbox area with some source code. Y
 ###### `CARBON_KEY`
 You will get this key when you add your bot to [Carbon](https://www.carbonitex.net/discord/).
 
+###### `DISCORD_BOTS_KEY`
+You will get this key when you add your bot to [Discord Bots](https://bots.discord.pw/).
+
 **If you do not have a Carbon key, remove this value from your `.env` file.**
+**If you do not have a Discord Bots key, remove this value from your `.env` file.**
