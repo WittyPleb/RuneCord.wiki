@@ -26,5 +26,5 @@ You will get this key when you add your bot to [Carbon](https://www.carbonitex.n
 ###### `DISCORD_BOTS_KEY`
 You will get this key when you add your bot to [Discord Bots](https://bots.discord.pw/).
 
-**If you do not have a Carbon key, remove this value from your `.env` file.**
+**If you do not have a Carbon key, remove this value from your `.env` file.**  
 **If you do not have a Discord Bots key, remove this value from your `.env` file.**
